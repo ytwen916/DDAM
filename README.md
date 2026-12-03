@@ -116,7 +116,7 @@ outputs/
 │       └── transformer_best_mAP.pth
 ├── nightreid/
 │   └── 528wD/
-│       └── LOSSTYPE_*_TRIWeight*_APS*_ANS*/
+│       └── LOSSTYPE_ddamtriplet_TRIWeight*_APS*_ANS*/
 │           └── transformer_best_mAP.pth
 └── loss/
     ├── night600/
