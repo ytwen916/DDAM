@@ -103,6 +103,34 @@ python train.py \
   DATASETS.ROOT_DIR /path/to/your_dataset_root
 ```
 
+### Download Trained Checkpoints
+
+To reproduce the reported results without retraining, download the corresponding trained checkpoints: [Baidu Netdisk](通过网盘分享的文件：outputs
+链接: https://pan.baidu.com/s/1MGobwU-RUZpo6zxDgNm-Dw?pwd=gjdp 提取码: gjdp 
+--来自百度网盘超级会员v2的分享).
+
+The checkpoint package is organized into the following experiment folders. Extract it under `./outputs/` and preserve the original directory and file names:
+
+```text
+outputs/
+├── night600/
+│   └── LOSSTYPE_ddamtriplet_TRIWeight*_APS*_ANS*/
+│       └── transformer_best_mAP.pth
+├── nightreid/
+│   └── 528wD/
+│       └── LOSSTYPE_*_TRIWeight*_APS*_ANS*/
+│           └── transformer_best_mAP.pth
+└── loss/
+    ├── night600/
+    │   └── LOSSTYPE_*_TRIWeight*/
+    │       └── transformer_best_mAP.pth
+    └── nightreid/
+        └── <loss_method>/<evaluation_protocol>/
+            └── test_log.txt
+```
+
+The `night600` and `nightreid` folders contain the DDAM checkpoints for the corresponding datasets, including the hyperparameter experiments. The `loss` folder contains the representative loss-function comparison experiments. Each trained model file is named `transformer_best_mAP.pth`; pass the required checkpoint path to `TEST.WEIGHT` when running the testing commands below.
+
 ### Testing
 
 ```bash
