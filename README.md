@@ -106,8 +106,7 @@ python train.py \
 ### Download Trained Checkpoints
 
 To reproduce the reported results without retraining, download the corresponding trained checkpoints: [Baidu Netdisk](通过网盘分享的文件：outputs
-链接: https://pan.baidu.com/s/1MGobwU-RUZpo6zxDgNm-Dw?pwd=gjdp 提取码: gjdp 
---来自百度网盘超级会员v2的分享).
+链接: https://pan.baidu.com/s/1MGobwU-RUZpo6zxDgNm-Dw?pwd=gjdp 提取码: gjdp ).
 
 The checkpoint package is organized into the following experiment folders. Extract it under `./outputs/` and preserve the original directory and file names:
 
