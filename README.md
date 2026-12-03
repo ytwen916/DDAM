@@ -136,13 +136,13 @@ The `night600` and `nightreid` folders contain the DDAM checkpoints for the corr
 python test.py \
   --config_file configs/nightreid/DDAM.yml \
   DATASETS.ROOT_DIR /path/to/your_dataset_root \
-  TEST.WEIGHT /path/to/transformer_best_mAP.pth
+  TEST.WEIGHT ./outputs/nightreid/528wD/LOSSTYPE_ddamtriplet_TRIWeight1.5_APS3_ANS1/transformer_best_mAP.pth
 
 # Night600
 python test.py \
   --config_file configs/night600/DDAM.yml \
   DATASETS.ROOT_DIR /path/to/your_dataset_root \
-  TEST.WEIGHT /path/to/transformer_best_mAP.pth
+  TEST.WEIGHT ./outputs/night600/LOSSTYPE_ddamtriplet_TRIWeight1.5_APS3_ANS8/transformer_best_mAP.pth
 ```
 For NightReID, four official evaluation protocols are available. The current dataset loader defaults to `528_wD`. To evaluate another protocol, update the active `self.query_dir` and `self.gallery_dir` assignments in `datasets/nightreid.py` according to the following table:
 
